@@ -4,15 +4,15 @@ View your Android screen on your computer and customize keyboard and mouse mappi
 
 ## Download
 
-[![Download for Windows](https://img.shields.io/badge/Windows-Download%20Beta-6750A4?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/Seoki0903-forest/MirrorCat/releases/download/v0.2.275-beta/MirrorCat-Windows-0.2.275-Setup.exe)
+[![Download for Windows](https://img.shields.io/badge/Windows-Download%20Beta-6750A4?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/Seoki0903-forest/MirrorCat/releases/download/v0.2.278-beta/MirrorCat-Windows-0.2.278-Setup.exe)
 
 [![Download for macOS](https://img.shields.io/badge/macOS-Apple%20Silicon%20ZIP-6750A4?style=for-the-badge&logo=apple&logoColor=white)](https://github.com/Seoki0903-forest/MirrorCat/releases/download/v0.2.149-beta/MirrorCat-macOS-0.2.149-build152-arm64.zip)
 
-**Windows:** 0.2.275 Beta (build 278). Close MirrorCat if it is running, then download and run the installer. [Portable ZIP](https://github.com/Seoki0903-forest/MirrorCat/releases/download/v0.2.275-beta/MirrorCat-Windows-0.2.275-portable.zip) is also available.
+**Windows:** 0.2.278 Beta (build 281). Close MirrorCat if it is running, then download and run the installer. [Portable ZIP](https://github.com/Seoki0903-forest/MirrorCat/releases/download/v0.2.278-beta/MirrorCat-Windows-0.2.278-portable.zip) is also available.
 
 **macOS:** 0.2.149 Beta (build 152) for Apple Silicon (arm64). Extract TabletControl.app from the ZIP and move it to Applications. This beta uses an ad hoc signature and has no Apple Developer ID signature or notarization. macOS may block it from opening. [Mac release notes](https://github.com/Seoki0903-forest/MirrorCat/releases/tag/v0.2.149-beta) · [Mac checksums](https://github.com/Seoki0903-forest/MirrorCat/releases/download/v0.2.149-beta/SHA256SUMS.txt)
 
-[Windows release notes](https://github.com/Seoki0903-forest/MirrorCat/releases/tag/v0.2.275-beta) · [Windows checksums](https://github.com/Seoki0903-forest/MirrorCat/releases/download/v0.2.275-beta/SHA256SUMS.txt) · [All releases](https://github.com/Seoki0903-forest/MirrorCat/releases)
+[Windows release notes](https://github.com/Seoki0903-forest/MirrorCat/releases/tag/v0.2.278-beta) · [Windows checksums](https://github.com/Seoki0903-forest/MirrorCat/releases/download/v0.2.278-beta/SHA256SUMS.txt) · [All releases](https://github.com/Seoki0903-forest/MirrorCat/releases)
 
 ## Connect your Android device
 

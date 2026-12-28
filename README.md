@@ -6,11 +6,11 @@ View your Android screen on your computer and customize keyboard and mouse mappi
 
 [![Download for Windows](https://img.shields.io/badge/Windows-Download-6750A4?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/Seoki0903-forest/MirrorCat/releases/download/v0.2.282/MirrorCat-Windows-0.2.282-Setup.exe)
 
-[![Download for macOS](https://img.shields.io/badge/macOS-Apple%20Silicon%20ZIP-6750A4?style=for-the-badge&logo=apple&logoColor=white)](https://github.com/Seoki0903-forest/MirrorCat/releases/download/v0.2.151-beta/MirrorCat-macOS-0.2.151-build154-arm64.zip)
+[![Download for macOS](https://img.shields.io/badge/macOS-Apple%20Silicon%20ZIP-6750A4?style=for-the-badge&logo=apple&logoColor=white)](https://github.com/Seoki0903-forest/MirrorCat/releases/download/v0.2.152/MirrorCat-macOS-0.2.152-build155-arm64.zip)
 
 **Windows:** 0.2.282 (build 285). Close MirrorCat if it is running, then download and run the installer. [Portable ZIP](https://github.com/Seoki0903-forest/MirrorCat/releases/download/v0.2.282/MirrorCat-Windows-0.2.282-portable.zip) is also available.
 
-**macOS:** 0.2.151 (build 154) for Apple Silicon (arm64). Extract TabletControl.app from the ZIP and move it to Applications. This build uses an ad hoc signature and has no Apple Developer ID signature or notarization. macOS may block it from opening. [Mac release notes](https://github.com/Seoki0903-forest/MirrorCat/releases/tag/v0.2.151-beta) · [Mac checksums](https://github.com/Seoki0903-forest/MirrorCat/releases/download/v0.2.151-beta/SHA256SUMS.txt)
+**macOS:** 0.2.152 (build 155) for Apple Silicon (arm64). Extract TabletControl.app from the ZIP and move it to Applications. This build uses an ad hoc signature and has no Apple Developer ID signature or notarization. macOS may block it from opening. [Mac release notes](https://github.com/Seoki0903-forest/MirrorCat/releases/tag/v0.2.152) · [Mac checksums](https://github.com/Seoki0903-forest/MirrorCat/releases/download/v0.2.152/SHA256SUMS.txt)
 
 [Windows release notes](https://github.com/Seoki0903-forest/MirrorCat/releases/tag/v0.2.282) · [Windows checksums](https://github.com/Seoki0903-forest/MirrorCat/releases/download/v0.2.282/SHA256SUMS.txt) · [All releases](https://github.com/Seoki0903-forest/MirrorCat/releases)
 
